@@ -1,0 +1,9 @@
+
+file:
+  path: sample-data/input.csv
+
+sinks:
+  rest: 50
+  grpc: 100
+  mq: 200
+  wide: 1000
